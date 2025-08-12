@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="6" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-12T16:13:00 IST" name="bstackdemo Suite" finished-at="2025-08-12T16:15:21 IST" duration-ms="141498">
+    <groups>
+    </groups>
+    <test started-at="2025-08-12T16:13:00 IST" name="LoginTests" finished-at="2025-08-12T16:13:57 IST" duration-ms="57544">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1921ad94]" started-at="2025-08-12T16:13:00 IST" name="setup" finished-at="2025-08-12T16:13:07 IST" duration-ms="7295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC_001_validLogin()[pri:0, instance:tests.LoginTest@1921ad94]" started-at="2025-08-12T16:13:07 IST" name="TC_001_validLogin" finished-at="2025-08-12T16:13:08 IST" duration-ms="1114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_001_validLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@1921ad94]" started-at="2025-08-12T16:13:08 IST" name="tearDown" finished-at="2025-08-12T16:13:15 IST" duration-ms="6909" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1921ad94]" started-at="2025-08-12T16:13:15 IST" name="setup" finished-at="2025-08-12T16:13:20 IST" duration-ms="4543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC_002_invalidLogin()[pri:0, instance:tests.LoginTest@1921ad94]" started-at="2025-08-12T16:13:20 IST" name="TC_002_invalidLogin" finished-at="2025-08-12T16:13:31 IST" duration-ms="11560" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[ TC_002 failed: Error message not shown for invalid login expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError:  TC_002 failed: Error message not shown for invalid login expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.LoginTest.TC_002_invalidLogin(LoginTest.java:35)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_002_invalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@1921ad94]" started-at="2025-08-12T16:13:31 IST" name="tearDown" finished-at="2025-08-12T16:13:37 IST" duration-ms="5285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1921ad94]" started-at="2025-08-12T16:13:37 IST" name="setup" finished-at="2025-08-12T16:13:41 IST" duration-ms="4569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC_003_emptyCredentials()[pri:0, instance:tests.LoginTest@1921ad94]" started-at="2025-08-12T16:13:41 IST" name="TC_003_emptyCredentials" finished-at="2025-08-12T16:13:52 IST" duration-ms="10898" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[ TC_003 failed: Error message not shown for empty credentials expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError:  TC_003 failed: Error message not shown for empty credentials expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.LoginTest.TC_003_emptyCredentials(LoginTest.java:46)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_003_emptyCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@1921ad94]" started-at="2025-08-12T16:13:52 IST" name="tearDown" finished-at="2025-08-12T16:13:57 IST" duration-ms="5279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- LoginTests -->
+    <test started-at="2025-08-12T16:13:58 IST" name="CartTests" finished-at="2025-08-12T16:14:44 IST" duration-ms="46207">
+      <class name="tests.AddToCartTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AddToCartTest@487db668]" started-at="2025-08-12T16:13:58 IST" name="setUp" finished-at="2025-08-12T16:14:02 IST" duration-ms="4535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_004_addIPhone12ToCartWithoutLogin()[pri:0, instance:tests.AddToCartTest@487db668]" started-at="2025-08-12T16:14:02 IST" name="TC_004_addIPhone12ToCartWithoutLogin" finished-at="2025-08-12T16:14:09 IST" duration-ms="6384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_004_addIPhone12ToCartWithoutLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AddToCartTest@487db668]" started-at="2025-08-12T16:14:09 IST" name="tearDown" finished-at="2025-08-12T16:14:09 IST" duration-ms="297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AddToCartTest@487db668]" started-at="2025-08-12T16:14:09 IST" name="setUp" finished-at="2025-08-12T16:14:13 IST" duration-ms="4232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_005_addFirstThreeItemsToCart()[pri:0, instance:tests.AddToCartTest@487db668]" started-at="2025-08-12T16:14:13 IST" name="TC_005_addFirstThreeItemsToCart" finished-at="2025-08-12T16:14:30 IST" duration-ms="16844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_005_addFirstThreeItemsToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AddToCartTest@487db668]" started-at="2025-08-12T16:14:30 IST" name="tearDown" finished-at="2025-08-12T16:14:30 IST" duration-ms="281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AddToCartTest -->
+      <class name="tests.AddToCartTest$TC_006_RemoveItemFromCart">
+        <test-method signature="removeIphone12FromCartWithoutLogin()[pri:0, instance:tests.AddToCartTest$TC_006_RemoveItemFromCart@46944ca9]" started-at="2025-08-12T16:14:30 IST" name="removeIphone12FromCartWithoutLogin" finished-at="2025-08-12T16:14:44 IST" duration-ms="13620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeIphone12FromCartWithoutLogin -->
+      </class> <!-- tests.AddToCartTest$TC_006_RemoveItemFromCart -->
+    </test> <!-- CartTests -->
+    <test started-at="2025-08-12T16:14:44 IST" name="CheckoutTests" finished-at="2025-08-12T16:15:21 IST" duration-ms="37298">
+      <class name="tests.CheckoutTest$TC_008_RemoveItemFromCart">
+        <test-method signature="removeIphone12FromCartWithoutLogin()[pri:0, instance:tests.CheckoutTest$TC_008_RemoveItemFromCart@32f232a5]" started-at="2025-08-12T16:15:07 IST" name="removeIphone12FromCartWithoutLogin" finished-at="2025-08-12T16:15:21 IST" duration-ms="13956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeIphone12FromCartWithoutLogin -->
+      </class> <!-- tests.CheckoutTest$TC_008_RemoveItemFromCart -->
+      <class name="tests.CheckoutTest">
+        <test-method signature="TC_007_fillCheckoutFormAndSubmit()[pri:0, instance:tests.CheckoutTest@2a448449]" started-at="2025-08-12T16:14:44 IST" name="TC_007_fillCheckoutFormAndSubmit" finished-at="2025-08-12T16:15:07 IST" duration-ms="23335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_007_fillCheckoutFormAndSubmit -->
+      </class> <!-- tests.CheckoutTest -->
+    </test> <!-- CheckoutTests -->
+  </suite> <!-- bstackdemo Suite -->
+</testng-results>
